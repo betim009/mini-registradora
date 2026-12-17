@@ -1,8 +1,8 @@
 # Mini Registradora | Ambiente do professor
 
-Use este painel para planejar a aula, consultar os gabaritos executados e corrigir as entregas da RegistroPay. Mantenha esta pasta no seu ambiente privado. O material compartilhado com o aluno vem da pasta irmã `mini-registradora`.
+Use este painel para planejar a aula, consultar os gabaritos executados e corrigir as entregas da RegistroPay.
 
-Esta pasta é a área de trabalho da branch local `professor`. A pasta `mini-registradora` usa a `main` para o aluno. Mantenha a branch `professor` local para preservar o acesso exclusivo aos gabaritos.
+Na pasta `mini-registradora`, use `git switch professor` para abrir este material e `git switch main` para voltar à versão do aluno. Crie as branches das demandas do aluno a partir da `main`. Mantenha `professor` local para preservar o acesso exclusivo aos gabaritos.
 
 ## Painel de aulas
 
@@ -43,7 +43,7 @@ Os exemplos e os exercícios de fixação ficam nos roteiros. Os gabaritos repro
 
 ## Executar os gabaritos
 
-Na pasta `mini-registradora-professor`, use Python 3.12 e o ambiente virtual `.venv`. O ambiente local já está preparado no Windows. Para criar um ambiente novo nesse sistema, execute:
+Na pasta `mini-registradora`, com a branch `professor` ativa, use Python 3.12 e o ambiente virtual `.venv`. O ambiente local já está preparado no Windows. Para criar um ambiente novo nesse sistema, execute:
 
 ```powershell
 py -3.12 -m venv .venv
@@ -57,7 +57,7 @@ python3.12 -m venv .venv
 ./.venv/bin/python -m pip install -r requirements.txt
 ```
 
-Para abrir o Jupyter no navegador, use `.\.venv\Scripts\python.exe -m notebook` no PowerShell ou `./.venv/bin/python -m notebook` no macOS. No VS Code ou Cursor, abra a pasta do professor, escolha o interpretador de `.venv` e use a mesma opção em **Select Kernel**.
+Para abrir o Jupyter no navegador, use `.\.venv\Scripts\python.exe -m notebook` no PowerShell ou `./.venv/bin/python -m notebook` no macOS. No VS Code ou Cursor, abra a pasta `mini-registradora`, escolha o interpretador de `.venv` e use a mesma opção em **Select Kernel**.
 
 Os caminhos dos notebooks funcionam da raiz ou de `gabaritos/`. Os gabaritos já incluem os resultados. Para refazer a execução, reinicie o kernel e execute todas as células em ordem. A última tarefa da DEM-012 atualiza cinco CSVs em `resultados/`.
 

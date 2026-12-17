@@ -1,0 +1,101 @@
+loja_id,nome_loja,cnpj,cidade,estado,segmento,data_cadastro,ativo
+L001,Mercado Cedro Azul,00.000.001/0001-37,São Paulo,SP,Supermercado,2025-06-10,True
+L002,Drogaria Cedro Azul,00.000.002/0001-81,Rio de Janeiro,RJ,Farmácia,2019-04-16,True
+L003,Bistrô Cedro Azul,00.000.003/0001-26,Caruaru,PE,Restaurante,2022-05-13,True
+L004,Padaria Cedro Azul,00.000.004/0001-71,Joinville,SC,Padaria,2021-12-07,True
+L005,Moda Cedro Azul,00.000.005/0001-15,Vila Velha,ES,Vestuário,2025-01-29,True
+L006,Eletrônica Cedro Azul,00.000.006/0001-60,Salvador,BA,Eletrônicos,2020-09-01,True
+L007,Pet Cedro Azul,00.000.007/0001-04,Anápolis,GO,Pet Shop,2022-11-06,False
+L008,Livraria Cedro Azul,00.000.008/0001-59,Juiz de Fora,MG,Livraria,2021-10-05,True
+L009,Academia Cedro Azul,00.000.009/0001-01,Maringá,PR,Academia,2021-07-30,True
+L010,Casa & Obra Cedro Azul,00.000.010/0001-28,Porto Alegre,RS,Material de Construção,2025-11-27,True
+L011,Mercado Vento Sul,00.000.011/0001-72,Juiz de Fora,MG,Supermercado,2023-06-28,True
+L012,Drogaria Vento Sul,00.000.012/0001-17,Londrina,PR,Farmácia,2025-03-09,True
+L013,Bistrô Vento Sul,00.000.013/0001-61,Caxias do Sul,RS,Restaurante,2025-08-11,True
+L014,Padaria Vento Sul,00.000.014/0001-06,Campinas,SP,Padaria,2020-07-11,False
+L015,Moda Vento Sul,00.000.015/0001-51,Petrópolis,RJ,Vestuário,2021-03-26,True
+L016,Eletrônica Vento Sul,00.000.016/0001-03,Recife,PE,Eletrônicos,2024-06-16,True
+L017,Pet Vento Sul,00.000.017/0001-40,Florianópolis,SC,Pet Shop,2025-12-27,True
+L018,Livraria Vento Sul,00.000.018/0001-94,Vila Velha,ES,Livraria,2021-01-16,True
+L019,Academia Vento Sul,00.000.019/0001-39,Salvador,BA,Academia,2022-11-10,True
+L020,Casa & Obra Vento Sul,00.000.020/0001-63,Goiânia,GO,Material de Construção,2023-05-19,True
+L021,Mercado Lago de Cobre,00.000.021/0001-08,Vila Velha,ES,Supermercado,2020-09-07,False
+L022,Drogaria Lago de Cobre,00.000.022/0001-52,Ilhéus,BA,Farmácia,2019-03-13,True
+L023,Bistrô Lago de Cobre,00.000.023/0001-05,Goiânia,GO,Restaurante,2025-06-07,True
+L024,Padaria Lago de Cobre,00.000.024/0001-41,Juiz de Fora,MG,Padaria,2020-06-06,True
+L025,Moda Lago de Cobre,00.000.025/0001-96,Curitiba,PR,Vestuário,2021-07-16,True
+L026,Eletrônica Lago de Cobre,00.000.026/0001-31,Porto Alegre,RS,Eletrônicos,2023-01-18,True
+L027,Pet Lago de Cobre,00.000.027/0001-85,São Paulo,SP,Pet Shop,2020-05-16,True
+L028,Livraria Lago de Cobre,00.000.028/0001-20,Petrópolis,RJ,Livraria,2021-04-26,False
+L029,Academia Lago de Cobre,00.000.029/0001-74,Caruaru,PE,Academia,2019-12-30,True
+L030,Casa & Obra Lago de Cobre,00.000.030/0001-07,Blumenau,SC,Material de Construção,2022-02-24,True
+L031,Mercado Grão de Luz,00.000.031/0001-43,Rio de Janeiro,RJ,Supermercado,2025-12-10,True
+L032,Drogaria Grão de Luz,00.000.032/0001-98,Olinda,PE,Farmácia,2022-07-22,True
+L033,Bistrô Grão de Luz,00.000.033/0001-32,Blumenau,SC,Restaurante,2025-04-28,True
+L034,Padaria Grão de Luz,00.000.034/0001-87,Vitória,ES,Padaria,2024-02-06,True
+L035,Moda Grão de Luz,00.000.035/0001-21,Ilhéus,BA,Vestuário,2022-06-30,False
+L036,Eletrônica Grão de Luz,00.000.036/0001-76,Goiânia,GO,Eletrônicos,2020-12-14,True
+L037,Pet Grão de Luz,00.000.037/0001-11,Belo Horizonte,MG,Pet Shop,2021-08-06,True
+L038,Livraria Grão de Luz,00.000.038/0001-65,Londrina,PR,Livraria,2024-08-22,True
+L039,Academia Grão de Luz,00.000.039/0001-00,Caxias do Sul,RS,Academia,2023-02-14,True
+L040,Casa & Obra Grão de Luz,00.000.040/0001-34,Campinas,SP,Material de Construção,2021-03-25,True
+L041,Mercado Ipê do Vale,00.000.041/0001-89,Londrina,PR,Supermercado,2021-11-17,True
+L042,Drogaria Ipê do Vale,00.000.042/0001-23,Porto Alegre,RS,Farmácia,2025-09-20,False
+L043,Bistrô Ipê do Vale,00.000.043/0001-78,Campinas,SP,Restaurante,2021-07-21,True
+L044,Padaria Ipê do Vale,00.000.044/0001-12,Rio de Janeiro,RJ,Padaria,2019-02-15,True
+L045,Moda Ipê do Vale,00.000.045/0001-67,Olinda,PE,Vestuário,2019-05-13,True
+L046,Eletrônica Ipê do Vale,00.000.046/0001-01,Florianópolis,SC,Eletrônicos,2025-04-14,True
+L047,Pet Ipê do Vale,00.000.047/0001-56,Vila Velha,ES,Pet Shop,2019-06-03,True
+L048,Livraria Ipê do Vale,00.000.048/0001-09,Ilhéus,BA,Livraria,2023-06-09,True
+L049,Academia Ipê do Vale,00.000.049/0001-45,Goiânia,GO,Academia,2020-08-18,False
+L050,Casa & Obra Ipê do Vale,00.000.050/0001-70,Uberlândia,MG,Material de Construção,2025-03-05,True
+L051,Mercado Rosa dos Ventos,00.000.051/0001-14,Ilhéus,BA,Supermercado,2022-03-24,True
+L052,Drogaria Rosa dos Ventos,00.000.052/0001-69,Goiânia,GO,Farmácia,2019-03-06,True
+L053,Bistrô Rosa dos Ventos,00.000.053/0001-03,Uberlândia,MG,Restaurante,2021-06-13,True
+L054,Padaria Rosa dos Ventos,00.000.054/0001-58,Maringá,PR,Padaria,2022-05-17,True
+L055,Moda Rosa dos Ventos,00.000.055/0001-01,Porto Alegre,RS,Vestuário,2020-09-10,True
+L056,Eletrônica Rosa dos Ventos,00.000.056/0001-47,Campinas,SP,Eletrônicos,2025-07-26,False
+L057,Pet Rosa dos Ventos,00.000.057/0001-91,Petrópolis,RJ,Pet Shop,2021-05-04,True
+L058,Livraria Rosa dos Ventos,00.000.058/0001-36,Caruaru,PE,Livraria,2023-08-21,True
+L059,Academia Rosa dos Ventos,00.000.059/0001-81,Joinville,SC,Academia,2019-01-10,True
+L060,Casa & Obra Rosa dos Ventos,00.000.060/0001-05,Serra,ES,Material de Construção,2019-02-20,True
+L061,Mercado Campo Sereno,00.000.061/0001-50,Recife,PE,Supermercado,2023-04-29,True
+L062,Drogaria Campo Sereno,00.000.062/0001-02,Blumenau,SC,Farmácia,2025-05-13,True
+L063,Bistrô Campo Sereno,00.000.063/0001-49,Vila Velha,ES,Restaurante,2021-07-13,False
+L064,Padaria Campo Sereno,00.000.064/0001-93,Salvador,BA,Padaria,2023-02-05,True
+L065,Moda Campo Sereno,00.000.065/0001-38,Anápolis,GO,Vestuário,2021-07-07,True
+L066,Eletrônica Campo Sereno,00.000.066/0001-82,Juiz de Fora,MG,Eletrônicos,2025-11-21,True
+L067,Pet Campo Sereno,00.000.067/0001-27,Curitiba,PR,Pet Shop,2024-04-21,True
+L068,Livraria Campo Sereno,00.000.068/0001-71,Caxias do Sul,RS,Livraria,2025-04-09,True
+L069,Academia Campo Sereno,00.000.069/0001-16,São Paulo,SP,Academia,2023-02-08,True
+L070,Casa & Obra Campo Sereno,00.000.070/0001-41,Rio de Janeiro,RJ,Material de Construção,2023-10-28,False
+L071,Mercado Pôr do Mar,00.000.071/0001-95,Porto Alegre,RS,Supermercado,2019-01-15,True
+L072,Drogaria Pôr do Mar,00.000.072/0001-30,Campinas,SP,Farmácia,2022-06-23,True
+L073,Bistrô Pôr do Mar,00.000.073/0001-84,Niterói,RJ,Restaurante,2025-10-10,True
+L074,Padaria Pôr do Mar,00.000.074/0001-29,Caruaru,PE,Padaria,2021-12-07,True
+L075,Moda Pôr do Mar,00.000.075/0001-73,Florianópolis,SC,Vestuário,2024-10-17,True
+L076,Eletrônica Pôr do Mar,00.000.076/0001-18,Serra,ES,Eletrônicos,2022-10-27,True
+L077,Pet Pôr do Mar,00.000.077/0001-62,Feira de Santana,BA,Pet Shop,2019-08-05,False
+L078,Livraria Pôr do Mar,00.000.078/0001-07,Goiânia,GO,Livraria,2024-05-19,True
+L079,Academia Pôr do Mar,00.000.079/0001-51,Uberlândia,MG,Academia,2025-08-08,True
+L080,Casa & Obra Pôr do Mar,00.000.080/0001-86,Londrina,PR,Material de Construção,2020-05-28,True
+L081,Mercado Lua de Abril,00.000.081/0001-21,Anápolis,GO,Supermercado,2022-11-05,True
+L082,Drogaria Lua de Abril,00.000.082/0001-75,Uberlândia,MG,Farmácia,2024-06-16,True
+L083,Bistrô Lua de Abril,00.000.083/0001-10,Curitiba,PR,Restaurante,2021-11-21,True
+L084,Padaria Lua de Abril,00.000.084/0001-64,Pelotas,RS,Padaria,2022-01-18,False
+L085,Moda Lua de Abril,00.000.085/0001-09,Campinas,SP,Vestuário,2024-08-06,True
+L086,Eletrônica Lua de Abril,00.000.086/0001-53,Rio de Janeiro,RJ,Eletrônicos,2019-10-18,True
+L087,Pet Lua de Abril,00.000.087/0001-06,Recife,PE,Pet Shop,2021-07-30,True
+L088,Livraria Lua de Abril,00.000.088/0001-42,Florianópolis,SC,Livraria,2022-06-23,True
+L089,Academia Lua de Abril,00.000.089/0001-97,Vitória,ES,Academia,2021-06-16,True
+L090,Casa & Obra Lua de Abril,00.000.090/0001-11,Ilhéus,BA,Material de Construção,2024-03-07,True
+L091,Mercado Jardim da Serra,00.000.091/0001-66,Joinville,SC,Supermercado,2022-11-30,False
+L092,Drogaria Jardim da Serra,00.000.092/0001-01,Vila Velha,ES,Farmácia,2023-08-15,True
+L093,Bistrô Jardim da Serra,00.000.093/0001-55,Feira de Santana,BA,Restaurante,2020-08-08,True
+L094,Padaria Jardim da Serra,00.000.094/0001-08,Anápolis,GO,Padaria,2021-09-30,True
+L095,Moda Jardim da Serra,00.000.095/0001-44,Uberlândia,MG,Vestuário,2025-03-04,True
+L096,Eletrônica Jardim da Serra,00.000.096/0001-99,Maringá,PR,Eletrônicos,2021-02-22,True
+L097,Pet Jardim da Serra,00.000.097/0001-33,Porto Alegre,RS,Pet Shop,2019-09-03,True
+L098,Livraria Jardim da Serra,00.000.098/0001-88,São Paulo,SP,Livraria,2024-01-20,False
+L099,Academia Jardim da Serra,00.000.099/0001-22,Petrópolis,RJ,Academia,2022-12-20,True
+L100,Casa & Obra Jardim da Serra,00.000.100/0001-19,Caruaru,PE,Material de Construção,2022-06-26,True

@@ -1,0 +1,6 @@
+credenciadora_id,nome_credenciadora,taxa_percentual,prazo_recebimento,ativo
+C01,Arco Lume,1.75,2,True
+C02,Clara Via,2.15,7,True
+C03,Trama Fluxo,2.50,14,True
+C04,Brisa Matiz,2.95,21,True
+C05,Nexo do Horizonte,3.40,30,False

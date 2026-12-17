@@ -1,6 +1,6 @@
 # Mini Registradora | Ambiente do professor
 
-Use este painel para planejar a aula, consultar os gabaritos executados e corrigir as entregas da RegistroPay.
+Use este painel para preparar a aula, abrir as respostas executadas e corrigir as atividades da RegistroPay.
 
 Na pasta `mini-registradora`, use `git switch professor` para abrir este material e `git switch main` para voltar à versão do aluno. Crie as branches das demandas do aluno a partir da `main`. Mantenha `professor` local para preservar o acesso exclusivo aos gabaritos.
 
@@ -23,10 +23,10 @@ Na pasta `mini-registradora`, use `git switch professor` para abrir este materia
 
 ## Como usar o material
 
-1. Siga a sequência DEM-001 a DEM-012. Antes de cada encontro, abra o roteiro e teste o exemplo de sala. Cada roteiro propõe uma aula de cerca de 60 minutos, com possibilidade de dividir as demandas mais densas.
-2. Durante a aula, use os exemplos do roteiro para apresentar o conceito. Reserve a demanda original para o aluno e use a seção **Como ajudar sem entregar a resposta** se ele precisar de apoio.
-3. Consulte o notebook do professor para conferir o raciocínio, a saída e os erros comuns. Use a rubrica junto à entrega para verificar os valores e aceitar outras soluções equivalentes.
-4. Registre a nota, as dificuldades e a evidência de aprendizagem em [Acompanhamento](acompanhamento.md). Consulte [Pendências da origem](PENDENCIAS.md) para os pontos que pedem um critério combinado.
+1. Siga da DEM-001 à DEM-012. Antes da aula, rode o exemplo do roteiro. Cada roteiro cabe em cerca de 60 minutos. Divida a aula em dois encontros se precisar de mais tempo.
+2. Mostre o conceito com o exemplo do roteiro. Em seguida, deixe o aluno fazer a atividade. Se ele travar, abra **Como ajudar sem entregar a resposta**.
+3. Use o gabarito para conferir o passo a passo. Use o guia de correção para comparar os resultados e aceitar outras soluções que cumpram a tarefa.
+4. Anote a nota e onde o aluno ainda precisa de ajuda em [Acompanhamento](acompanhamento.md). Veja [os pontos para combinar na correção](PENDENCIAS.md).
 
 Os exemplos e os exercícios de fixação ficam nos roteiros. Os gabaritos reproduzem as 98 tarefas originais na mesma ordem e usam os seis CSVs copiados da base do aluno.
 
@@ -57,14 +57,16 @@ python3.12 -m venv .venv
 ./.venv/bin/python -m pip install -r requirements.txt
 ```
 
-Para abrir o Jupyter no navegador, use `.\.venv\Scripts\python.exe -m notebook` no PowerShell ou `./.venv/bin/python -m notebook` no macOS. No VS Code ou Cursor, abra a pasta `mini-registradora`, escolha o interpretador de `.venv` e use a mesma opção em **Select Kernel**.
+No VS Code ou no Cursor, use **File > Open Workspace from File** e escolha [RegistroPay.code-workspace](RegistroPay.code-workspace). Ele abre `gabaritos/` como pasta de trabalho. No notebook, escolha em **Select Kernel** o Python da `.venv` na raiz do projeto.
 
-Os caminhos dos notebooks funcionam da raiz ou de `gabaritos/`. Os gabaritos já incluem os resultados. Para refazer a execução, reinicie o kernel e execute todas as células em ordem. A última tarefa da DEM-012 atualiza cinco CSVs em `resultados/`.
+Para usar o navegador, rode `.\.venv\Scripts\python.exe -m notebook` no PowerShell ou `./.venv/bin/python -m notebook` no macOS, a partir da raiz. Na página que abrir, entre em `gabaritos/` e abra o notebook.
+
+O kernel começa em `gabaritos/`, por isso os notebooks leem `../dados/` e gravam em `../resultados/`. Para conferir a pasta, use `%pwd` em uma célula de teste. Se aparecer a raiz no editor, reabra o workspace e reinicie o kernel. Se preferir, use o navegador. Os gabaritos já têm os resultados salvos. Para refazer, reinicie o kernel e rode as células em ordem. A última tarefa da DEM-012 atualiza cinco CSVs em `resultados/`.
 
 ## Avaliação e revisão de Pull Requests
 
-- Confira as quantidades, os valores, as colunas e os filtros descritos na rubrica. Cada demanda soma 10 pontos. Para crédito parcial, registre qual requisito da tarefa foi atendido e use a pontuação dela como limite.
-- Considere equivalente o código que preserva o universo analisado, a granularidade e o resultado. Quando a demanda pede explicitamente um método, avalie seu uso como parte da atividade.
+- Confira as quantidades, os valores, as colunas e os filtros do guia de correção. Cada atividade soma 10 pontos. Se parte da tarefa estiver certa, anote o que o aluno fez e atribua até o máximo previsto para a tarefa.
+- Aceite outro jeito de chegar ao resultado quando ele usa as mesmas linhas, mantém o mesmo nível de detalhe e atende ao enunciado. Se a tarefa pedir um método pelo nome, confira seu uso.
 - Reinicie o kernel da entrega e rode o notebook em ordem. Confira se a branch contém somente os arquivos necessários e se os CSVs de origem foram preservados.
 - Na revisão do PR, cite a tarefa, descreva o comportamento observado e indique uma forma de conferir a correção. Peça o ajuste na mesma branch. Após a nova execução e a conferência, atualize a nota e o status no acompanhamento.
 - Nos cálculos financeiros, confira filtros, casas decimais e a direção das diferenças. A DEM-007 usa a convenção de arredondamento descrita em [Pendências da origem](PENDENCIAS.md#dem-007--arredondamento-em-empates-de-meio-centavo).

@@ -1,0 +1,12 @@
+{
+  "folders": [
+    {
+      "path": "gabaritos"
+    }
+  ],
+  "settings": {
+    "jupyter.notebookFileRoot": "${workspaceFolder}",
+    "python.defaultInterpreterPath": "${workspaceFolder}/../.venv",
+    "terminal.integrated.cwd": "${workspaceFolder}/.."
+  }
+}

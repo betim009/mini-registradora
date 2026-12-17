@@ -1,6 +1,6 @@
 # Acompanhamento do aluno
 
-Preencha a data de início quando combinar a demanda e a de conclusão após a revisão final. Registre a nota de 0 a 10 conforme a rubrica e use os campos de dificuldades e observações para guardar evidências específicas da aula ou do PR.
+Anote a data em que combinar a atividade e a data em que terminar a revisão. Dê uma nota de 0 a 10. Nos comentários, registre o que o aluno já conseguiu fazer e onde precisou de ajuda.
 
 ## Demandas
 
@@ -23,7 +23,7 @@ Os status disponíveis são **Não iniciado**, **Em desenvolvimento**, **Aguarda
 
 ## Competências
 
-Deixe o domínio vazio até observar uma tentativa. Registre a demanda e uma evidência ao atribuir um nível.
+Preencha o nível depois de ver o aluno tentar. Anote em qual atividade você observou e o que ele conseguiu fazer.
 
 | Nível | Descrição |
 | --- | --- |

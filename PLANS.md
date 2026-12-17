@@ -1,6 +1,24 @@
 # Planejamento do ambiente do professor
 
-O ambiente fica em uma pasta irmã do projeto do aluno. A referência é o conjunto de arquivos que já existe no projeto do aluno.
+## Refatoração pedagógica
+
+- [x] Conferir o material das duas versões e preparar uma área de revisão do aluno a partir da `main`.
+- [x] Simplificar enunciados e sincronizar as 98 tarefas entre demandas, notebooks do aluno e gabaritos.
+- [x] Revisar guias, exemplos, aulas, explicações e rubricas na ordem da trilha.
+- [x] Padronizar caminhos relativos e separar os exemplos e as soluções em passos.
+- [x] Executar os gabaritos e conferir os resultados, os seis CSVs e a separação das versões.
+
+### Conferência da refatoração
+
+- Rodaram os 12 gabaritos no Python 3.12. Os 98 resultados foram comparados com os da versão anterior e os cinco arquivos do relatório final coincidiram byte a byte.
+- As quatro atividades guiadas rodaram no ambiente virtual da revisão do aluno. Os 12 notebooks do aluno continuam com as células de resposta vazias.
+- Foram conferidos os caminhos do kernel no Jupyter Server, os seis CSVs em cada versão, 24 exemplos executáveis, 361 links internos e as pontuações das 12 rubricas. O VS Code e o Cursor receberam um workspace com a pasta do notebook como raiz. A execução foi testada no Jupyter, sem teste pelas interfaces dos editores.
+
+As mudanças do professor estão na branch `professor`. As do aluno ficam numa área de trabalho temporária do mesmo repositório, aberta no commit da `main`. Assim, dá para revisar as duas versões sem registrar commits.
+
+## Registro da implementação inicial
+
+O ambiente do professor nasceu numa pasta separada, com os arquivos do aluno como referência.
 
 ## Checklist
 
